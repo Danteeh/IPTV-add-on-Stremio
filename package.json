@@ -1,0 +1,12 @@
+{
+  "name": "stremio-iptv",
+  "version": "1.0.0",
+  "main": "server-render.js",
+  "scripts": {
+    "start": "node server-render.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}

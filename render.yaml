@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: stremio-iptv
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.16.0
